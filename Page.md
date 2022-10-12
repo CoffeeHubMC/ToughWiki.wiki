@@ -13,7 +13,7 @@ Currently 2 types of specific interactions supported:
 ```yaml (example)
 leftClickAction:
    goto: pvp
-leftClickAction:
+rightClickAction:
    goto: farm
 ```
 
