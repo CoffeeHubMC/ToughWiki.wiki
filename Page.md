@@ -6,6 +6,17 @@ Every page has a [view](https://github.com/CoffeeHubMC/ToughWiki/wiki/View) (if 
 TBD
 
 # Actions
+Actions are specified in the item config.  
+If the action is specified at the top level, it executes on any interaction with an item.
+
+Currently 2 types of specific interactions supported:
+```yaml (example)
+leftClickAction:
+   goto: pvp
+leftClickAction:
+   goto: farm
+```
+
 ## GOTO
 Specified as `goto: <view_name>`. Opens a view.
 ## BACK
