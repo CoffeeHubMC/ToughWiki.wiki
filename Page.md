@@ -6,7 +6,38 @@ Every page has a [view](https://github.com/CoffeeHubMC/ToughWiki/wiki/View) (if 
 TBD
 
 # Actions
-TBD
+## GOTO
+Specified as `goto: <view_name>`. Opens a view.
+## BACK
+Specified as `action: BACK`. Opens a parent view.
+## CLOSE
+Specified as `action: CLOSE`. Closes the current view.
+## COMMAND
+Specified as `command: <command_WITHOUT_SLASH>` (example: `command: tp 0 70 0`). 
+Executes a command as a viewer.  
+Supports placeholders.
+## SOUND
+Specified as 
+```yaml
+sound: minecraft:ui.button.click # required
+volume: 1 # optional
+pitch: 1 # optional
+```
+Plays the sound. 
+## SWITCH
+Works only with Default View. Specified as: `switchTo: <reference>`.  
+
+Requires a reference to an item.  
+Reference is specified for an item config as such:
+```yaml
+items:
+  ...
+  - type: 'OAK_PLANKS'
+    switchTo: 'iron'
+  - type: 'IRON_INGOT'
+    ref: 'iron'
+```
+So that clicking on OAK_PLANKS will switch an item in the target slot to IRON_INGOT (which has a ref `iron`)
 
 # Item Modifiers (attributes, props)
 TBD
