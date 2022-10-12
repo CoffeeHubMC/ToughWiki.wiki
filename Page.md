@@ -1,5 +1,6 @@
 # TLDR
 Page is a named data container, e.g. it contains a title, size, parent, items and their info.
+Every page if applicable has a [view](https://github.com/CoffeeHubMC/ToughWiki/wiki/View).
 
 # Modifiers
 TBD
@@ -18,5 +19,3 @@ example:
   parent: default # parent of this page
   items: []
 ```
-
-Every page is applicable has a view.
