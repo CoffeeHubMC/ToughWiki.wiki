@@ -1,6 +1,6 @@
-# TLDR
+# Abstract
 Page is a named data container, e.g. it contains a title, size, parent, items and their info.
-Every page if applicable has a [view](https://github.com/CoffeeHubMC/ToughWiki/wiki/View).
+Every page has a [view](https://github.com/CoffeeHubMC/ToughWiki/wiki/View) (if applicable).
 
 # Modifiers
 TBD
