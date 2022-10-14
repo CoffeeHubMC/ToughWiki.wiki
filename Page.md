@@ -3,7 +3,16 @@ Page is a named data container, e.g. it contains a title, size, parent, items an
 Every page has a [view](https://github.com/CoffeeHubMC/ToughWiki/wiki/View) (if applicable).
 
 # Modifiers
-TBD
+Every page can have modifiers. Modifiers can be used by views/plugins.
+```yml
+sample:
+  size: 4
+  title: 'Sample'
+  modifiers:
+    my_attr_name: my_attr_value
+    ...
+```
+
 
 # Actions
 Actions are specified in the item config.  
@@ -51,7 +60,7 @@ items:
 So that clicking on OAK_PLANKS will switch an item in the target slot to IRON_INGOT (which has a ref `iron`)
 
 # Item Modifiers (attributes, props)
-TBD
+Every item has their modifiers as the page does. They can be used by views/plugins.
 
 # Example page config
 ```yaml (plugins/ToughWiki/pages/example.yml)
